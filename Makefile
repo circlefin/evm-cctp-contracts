@@ -81,9 +81,6 @@ anvil-test-v2: anvil
 	pip3 install -r requirements.txt
 	python anvil/crosschainTransferITV2.py
 
-anvil-impersonate:
-	python ./scripts/impersonateAnvilAccounts.py $(ADDRESSES) --balance 10
-
 deploy-local:
 	@docker exec anvil forge script anvil/scripts/${contract}.s.sol:${contract}Script --rpc-url http://localhost:8545  --private-key 0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80 --broadcast
 
